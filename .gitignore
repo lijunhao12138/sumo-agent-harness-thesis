@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+dist/
+*.egg-info/
+
+# Project environments
+.venv/
+venv/
+env/
+
+# IDE and local settings
+.idea/
+.vscode/
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+
+# Model weights and training artifacts
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.onnx
+checkpoints/
+models/
+wandb/
+mlruns/
+
+# Generated simulation outputs and bulky datasets
+outputs/
+runs/
+sumo_outputs/
+generated_data/
+*.tripinfo.xml
+*.fcd.xml
+*.emissions.xml
+*.stat.xml
+*.log
+
+# OS/editor temporary files
+Thumbs.db
+.DS_Store
+*.swp
